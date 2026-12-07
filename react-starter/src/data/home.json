@@ -1,0 +1,106 @@
+[
+    {
+        "id": "about",
+        "title": "About Me",
+        "description": "I build gameplay systems, boss encounters, and minigames for the Minecraft Marketplace. I’ve spent 6+ years at Cyclone Designs bringing worlds to life."
+    },
+    {
+        "id": "projects",
+        "title": "My Projects",
+        "description": "Here are some of the projects I have worked on.",
+        "items": [
+            {
+                "title": "Cubimo",
+                "role": "Lead Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "I led development and contributed to every gameplay system. I focused on the Cubipedia, creature behaviors and interactions, challenger fights, and boss encounters. I also reviewed code and mentored junior developers one-on-one.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=f0b202cb-af86-47c1-949a-bbdc2ac4f8ee"
+            },
+            {
+                "title": "Lightyear",
+                "role": "Secondary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=ded4fa06-086c-43e6-8d80-5eef22916ff5"
+            },
+            {
+                "title": "Minions",
+                "role": "Secondary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=807bbbc2-5aac-44e8-9d69-2b7303f25087"
+            },
+            {
+                "title": "Dragon Ball Z",
+                "role": "Secondary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=4730409a-ba78-416b-9589-6d089218047c"
+            },
+            {
+                "title": "Mining Expansion",
+                "role": "Primary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=d0e490fd-5b00-450b-9d19-80fc3254f067"
+            },
+            {
+                "title": "Zombie World",
+                "role": "Secondary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=62929e8b-d049-4eea-89f2-7e23b66d71e5"
+            },
+            {
+                "title": "Furniture Expansion",
+                "role": "Primary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=9edb89c7-3f88-4e75-81ce-cb104feab206"
+            },
+            {
+                "title": "Dragon Expansion",
+                "role": "Secondary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=27f9de9b-6343-4e0e-988a-d34807e441e1"
+            },
+            {
+                "title": "World of Magic: Flame Prince",
+                "role": "Primary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=e755099b-9ade-44f4-a6a1-6f685867dac3"
+            },
+            {
+                "title": "Magic School",
+                "role": "Secondary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=7a07e200-fbb6-4ea7-9a96-8f3bec93a121"
+            },
+            {
+                "title": "Modern Furniture",
+                "role": "Primary Developer",
+                "imageSrc": "/images/favicon.svg",
+                "description": "A personal website developed using React and TypeScript.",
+                "href": "https://marketplace.minecraft.net/en-us/pdp?id=6fd45106-1819-4c90-b2f6-7a5c9684b142"
+            }
+        ]
+    },
+    {
+        "id": "contact",
+        "title": "Contact Me",
+        "description": "Feel free to reach out to me.",
+        "items": [
+            {
+                "title": "Email",
+                "href": "mailto:tim.n.titus@gmail.com"
+            },
+            {
+                "title": "GitHub",
+                "href": "https://github.com/codemoetee"
+            }
+        ]
+    }
+]
