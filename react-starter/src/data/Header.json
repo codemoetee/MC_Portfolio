@@ -1,0 +1,45 @@
+{
+  "imageSrc": "/images/react.svg",
+  "children": [
+    {
+      "p": [
+        {
+          "className": "header_subtitle",
+          "text": "MINECRAFT BEDROCK DEVELOPER"
+        }
+      ]
+    },
+    {
+      "h1": [
+        {
+          "className": "header_title",
+          "text": "Timothy Titus"
+        }
+      ]
+    },
+    {
+      "p": [
+        {
+          "className": "header_blurb",
+          "text": "I build gameplay systems, boss encounters, and minigames for the Minecraft Marketplace. I’ve spent 6+ years at Cyclone Designs bringing worlds to life."
+        }
+      ]
+    },
+    {
+      "a": [
+        {
+          "className": "header_project_button",
+          "text": "View projects",
+          "href": "#projects",
+          "icon": "ArrowRight"
+        },
+        {
+          "className": "header_contact_button",
+          "text": "Get in touch",
+          "href": "#contact",
+          "icon": "Mail"
+        }
+      ]
+    }
+  ]
+}

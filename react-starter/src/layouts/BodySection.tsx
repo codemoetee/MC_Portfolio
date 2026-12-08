@@ -1,4 +1,4 @@
-import { Component, type ReactNode } from "react";
+import { Component, createRef, type ReactNode } from "react";
 import "../styles/BodySection.css";
 
 export interface BodySectionItem {
@@ -15,52 +15,117 @@ export interface BodySectionData {
   title: string;
   description?: string;
   items?: BodySectionItem[];
+  responsibilities?: BodySectionItem[];
 }
 
 export interface BodySectionProps {
   data: BodySectionData;
   children?: ReactNode;
 }
+interface BodySectionState {
+  selectedItem: BodySectionItem | null;
+}
 
-// class BodySection extends Component<BodySectionProps> {
-//   render() {
-//     const data = this.props.data;
-//     return (
-//       <section id={data.id} className="body_section">
-//         <h2>{data.title}</h2>
-//         {data.description && <p>{data.description}</p>}
-
-//         {data.items && (
-//           <div className="body_section_items">
-//             {data.items.map((item, index) => {
-//               <article key={index} className="body_section_item">
-//                 <h3>{item.title}</h3>
-//                 {item.imageSrc && <img src={item.imageSrc} alt={item.title} />}
-
-//                 {item.description && <p>{item.description}</p>}
-
-//                 {item.href && <a href={item.href}>Learn More</a>}
-//               </article>
-//             })}
-//           </div>
-//         )}
-
-//         {this.props.children}
-//       </section>
-//     );
-//   }
-// }
-class BodySection extends Component<BodySectionProps> {
+class BodySection extends Component<BodySectionProps, BodySectionState> {
+  private readonly dialogRef = createRef<HTMLDialogElement>();
+  state: BodySectionState = {
+    selectedItem: null,
+  };
+  private openModal(item: BodySectionItem): void {
+    this.setState({ selectedItem: item }, () => {
+      this.dialogRef.current?.showModal();
+    });
+  }
+  private closeModal(): void {
+    this.dialogRef.current?.close();
+  }
   private renderItem(item: BodySectionItem, index: number): ReactNode {
     return (
       <article key={index} className="body_section_item">
-        {item.imageSrc && <img src={item.imageSrc} alt={item.title} />}
-        <h3>{item.href ? <a href={item.href}>{item.title}</a> : item.title}</h3>
-        {item.role && <p className="body_section_item_role">{item.role}</p>}
-        <hr />
+        <button
+          type="button"
+          className="body_section_item_trigger"
+          onClick={() => this.openModal(item)}
+        >
+          {item.imageSrc && <img src={item.imageSrc} alt={item.title} />}
 
-        {item.description && <p>{item.description}</p>}
+          {item.title}
+        </button>
       </article>
+    );
+  }
+
+  private renderResponsibility(
+    item: BodySectionItem,
+    index: number,
+  ): ReactNode {
+    return (
+      <article key={index} className="body_section_responsibility">
+        <h3 className="responsibility_title">{item.title}</h3>
+
+        {item.description && (
+          <p className="responsibility_description">{item.description}</p>
+        )}
+      </article>
+    );
+  }
+
+  private renderResponsibilities(): ReactNode {
+    const responsibilities = this.props.data.responsibilities;
+
+    if (!responsibilities?.length) {
+      return null;
+    }
+
+    return (
+      <div className="body_section_responsibilities">
+        {responsibilities.map((item, index) =>
+          this.renderResponsibility(item, index),
+        )}
+      </div>
+    );
+  }
+
+  private renderModal(): ReactNode {
+    const item = this.state.selectedItem;
+
+    return (
+      <dialog
+        ref={this.dialogRef}
+        className="body_section_modal"
+        aria-label={item?.title ?? "Project details"}
+        onClose={() => this.setState({ selectedItem: null })}
+      >
+        {item && (
+          <>
+            <button
+              type="button"
+              className="modal_close_button"
+              onClick={() => this.closeModal()}
+              aria-label="Close window"
+            >
+              &times;
+            </button>
+
+            {item.imageSrc && <img src={item.imageSrc} alt={item.title} />}
+            <div className="modal_data_section">
+              <h2>{item.title}</h2>
+              {item.role && <p className="modal_role">{item.role}</p>}
+              <hr className="modal_hr" />
+
+              {item.description && (
+                <p className="modal_description">{item.description}</p>
+              )}
+
+              {item.href && (
+                <a href={item.href} className="modal_button">
+                  Visit project
+                </a>
+              )}
+            </div>
+          </>
+        )}
+      </dialog>
     );
   }
 
@@ -72,27 +137,43 @@ class BodySection extends Component<BodySectionProps> {
     }
 
     return (
-      <div className="body_section_items">
-        {items.map((item, index) => this.renderItem(item, index))}
-      </div>
+      <>
+        <div className="body_section_items">
+          {items.map((item, index) => this.renderItem(item, index))}
+        </div>
+
+        {this.renderModal()}
+      </>
     );
   }
 
-  public render() {
+  public render(): ReactNode {
     const data = this.props.data;
 
     return (
-      <section id={data.id} className="body_section">
-        <h2>{data.title}</h2>
+        <section
+            id={data.id}
+            className={`body_section ${data.id}`}
+        >
+            <h2 className="body_section_title">
+                {data.title}
+            </h2>
 
-        {data.description && <p>{data.description}</p>}
+            <div className="body_section_content">
+              {this.renderResponsibilities()}
+                {data.description && (
+                    <p className="body_section_description">
+                        {data.description}
+                    </p>
+                )}
+            </div>
 
-        {this.renderItems()}
+            {this.renderItems()}
 
-        {this.props.children}
-      </section>
+            {this.props.children}
+        </section>
     );
-  }
+}
 }
 
 export default BodySection;

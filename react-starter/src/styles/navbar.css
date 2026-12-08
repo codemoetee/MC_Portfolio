@@ -1,0 +1,82 @@
+.header_nav {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #17181e;
+}
+
+.header_nav h1 {
+  font-size: 42px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+.header_nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 44px;
+  min-height: 44px;
+
+  color: #808080;
+  border-radius: 8px;
+
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.header_nav a svg {
+  width: clamp(24px, 4vw, 32px);
+  height: clamp(24px, 4vw, 32px);
+}
+
+.header_nav a:hover {
+  color: #3498db;
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
+.header_nav a:focus-visible {
+  outline: 2px solid #3498db;
+  outline-offset: 4px;
+}
+
+.nav_bar_buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav_bar_label {
+  display: flex;
+  align-items: center;
+}
+
+.nav_bar_label[data-justified="left_justified"] {
+  justify-content: flex-start;
+}
+
+.nav_bar_label[data-justified="center_justified"] {
+  justify-content: center;
+}
+
+.nav_bar_label[data-justified="right_justified"] {
+  justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+  .header_nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

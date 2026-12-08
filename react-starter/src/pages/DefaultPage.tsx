@@ -1,12 +1,13 @@
 import { Component, type ReactNode } from "react";
-import Header from "../layouts/Header";
+import Header, { type HeaderProps } from "../layouts/Header";
 import Footer from "../layouts/Footer";
+import TopNavBar from "../components/TopNavBar";
 
 export interface PageProps {
   id: string;
   name?: string;
   hasHeader: boolean;
-  headerImageSrc?: string;
+  headerData?: HeaderProps;
   hasFooter: boolean;
 }
 
@@ -14,7 +15,7 @@ class DefaultPage extends Component<PageProps> {
   id: string;
   name?: string;
   hasHeader: boolean;
-  headerImageSrc?: string;
+  headerData?: HeaderProps;
   hasFooter: boolean;
 
   constructor(props: PageProps) {
@@ -22,7 +23,7 @@ class DefaultPage extends Component<PageProps> {
     this.id = props.id;
     this.name = props.name;
     this.hasHeader = props.hasHeader;
-    this.headerImageSrc = props.headerImageSrc;
+    this.headerData = props.headerData;
     this.hasFooter = props.hasFooter;
   }
 
@@ -33,8 +34,9 @@ class DefaultPage extends Component<PageProps> {
   render() {
     return (
       <section id={this.props.id} className="page">
-        {this.hasHeader && this.headerImageSrc && (
-          <Header imageSrc={this.headerImageSrc} />
+        <TopNavBar />
+        {this.hasHeader && this.headerData && (
+          <Header {...this.headerData} />
         )}
         <main className="page_body">{this.renderContent()}</main>
         {this.hasFooter && <Footer>Footer content</Footer>}

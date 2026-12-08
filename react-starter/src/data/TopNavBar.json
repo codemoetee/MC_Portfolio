@@ -1,0 +1,30 @@
+{
+        "label": {
+            "text": "Timothy Titus",
+            "justified": "left_justified"
+        },
+        "buttons": {
+            "right_justified": [
+                {
+                    "text": "Home",
+                    "href": "#home",
+                    "icon": "House"
+                },
+                {
+                    "text": "Projects",
+                    "href": "#projects",
+                    "icon": "FolderKanban"
+                },
+                {
+                    "text": "About",
+                    "href": "#about",
+                    "icon": "UserRound"
+                },
+                {
+                    "text": "Contact",
+                    "href": "#contact",
+                    "icon": "Mail"
+                }
+            ]
+        }
+    }

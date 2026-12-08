@@ -1,13 +1,7 @@
 [
     {
-        "id": "about",
-        "title": "About Me",
-        "description": "I build gameplay systems, boss encounters, and minigames for the Minecraft Marketplace. I’ve spent 6+ years at Cyclone Designs bringing worlds to life."
-    },
-    {
         "id": "projects",
-        "title": "My Projects",
-        "description": "Here are some of the projects I have worked on.",
+        "title": "Projects",
         "items": [
             {
                 "title": "Cubimo",
@@ -89,9 +83,28 @@
         ]
     },
     {
+        "id": "about",
+        "title": "About",
+        "description": "I’m a gameplay developer based in Bakersfield, California. I joined Cyclone Designs in February 2020. My work ranges from writing every gameplay system on a project to leading a team and mentoring junior developers.\n\nI earned an associate degree in Programming and Systems Analysis at Paradise Valley Community College.",
+        "responsibilities": [
+            {
+                "title": "Planning and scope",
+                "description": "I review design documents with artists and writers, flag missing assets, and check which mechanics we can build within budget."
+            },
+            {
+                "title": "Gameplay reviews",
+                "description": "I record gameplay throughout development so leads and artists can see how their work plays, refine assets, and request changes."
+            },
+            {
+                "title": "Testing and release",
+                "description": "I coach QA testers on covering gameplay scenarios and writing clear reproduction steps so developers can track down and fix bugs."
+            }
+        ]
+
+    },
+    {
         "id": "contact",
-        "title": "Contact Me",
-        "description": "Feel free to reach out to me.",
+        "title": "Contact",
         "items": [
             {
                 "title": "Email",
