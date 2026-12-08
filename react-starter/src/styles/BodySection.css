@@ -4,37 +4,38 @@
 }
 
 .body_section_title {
-    display: flex;
-    width: 85%;
-    margin-inline: auto;
-    align-items: center;
-    gap: 8px;
-    font-size: 42px;
-    font-family: "Courier New", monospace;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    text-align: left;
-    color: #64ffda;
+  display: flex;
+  width: 85%;
+  margin-inline: auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 42px;
+  font-family: "Courier New", monospace;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: left;
+  color: #64ffda;
 }
 
 .body_section_title::before {
-    content: "";
-    width: 20px;
-    height: 3px;
-    background-color: currentColor;
-    flex-shrink: 0;
+  content: "";
+  width: 20px;
+  height: 3px;
+  background-color: currentColor;
+  flex-shrink: 0;
 }
 
+/* .body_section.projects */
 .body_section.projects .body_section_items {
-    display: grid;
-    align-items: stretch;
-    width: 85%;
-    margin-inline: auto;
+  display: grid;
+  align-items: stretch;
+  width: 85%;
+  margin-inline: auto;
 
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-auto-rows: 1fr;
-    gap: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 20px;
 }
 
 .body_section.projects .body_section_item {
@@ -125,80 +126,99 @@
   outline: 2px solid #64ffda;
 }
 
-
 /* .body_section.about */
-
 .body_section.about .body_section_content {
-    display: flex;
-    width: 85%;
-    margin-inline: auto;
-    align-items: center;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: start;
-    gap: 40px;
+  display: flex;
+  width: 85%;
+  margin-inline: auto;
+  align-items: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
 }
+
 .body_section.about .body_section_description {
-    white-space: pre-line;
-    line-height: 1.6;
-    text-align: left;
-    margin: 0;
+  white-space: pre-line;
+  line-height: 1.6;
+  text-align: left;
+  margin: 0;
 }
+
 .body_section.about .body_section_responsibilities {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .body_section_responsibility {
-    padding: 20px;
-    border: 1px solid #404040;
-    border-radius: 8px;
-    background-color: #1c2030;
-    text-align: left;
+  padding: 20px;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  background-color: #1c2030;
+  text-align: left;
 }
 
 .responsibility_title {
-    color: #64ffda;
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin: 0 0 8px;
+  color: #64ffda;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 8px;
 }
 
 .responsibility_description {
-    line-height: 1.6;
-    margin: 0;
-    white-space: pre-line;
+  line-height: 1.6;
+  margin: 0;
+  white-space: pre-line;
 }
-
 
 /* .body_section.contact */
-.body_section.contact .body_section_description {
-    white-space: pre-line;
-    line-height: 1.6;
-    text-align: left;
+.body_section.contact .body_section_content {
+  display: flex;
+  width: 85%;
+  margin-inline: auto;
+  align-items: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
+}
+.body_section.contact .body_section_links {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
 }
 
+.body_section.contact .body_section_item_trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  gap: 10px;
 
+  background-color: transparent;
+  color: #64ffda;
+  border: 1px solid #64ffda;
 
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
 
+.body_section.contact .body_section_item_trigger:hover {
+  background-color: #64ffda;
+  color: #100e20;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+/* Modal stuff */
 .modal_close_button {
   position: absolute;
   top: 15px;
@@ -302,8 +322,8 @@
   }
 }
 @media (max-width: 768px) {
-    .body_section.about .body_section_content {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
+  .body_section.about .body_section_content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }

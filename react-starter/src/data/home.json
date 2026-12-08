@@ -105,7 +105,7 @@
     {
         "id": "contact",
         "title": "Contact",
-        "items": [
+        "links": [
             {
                 "title": "Email",
                 "href": "mailto:tim.n.titus@gmail.com"
