@@ -10,12 +10,12 @@
   align-items: center;
   gap: 8px;
   font-size: 42px;
-  font-family: "Courier New", monospace;
+  font-family: "Geist", sans-serif;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
   text-align: left;
-  color: #64ffda;
+  color: #38BDF8;
 }
 
 .body_section_title::before {
@@ -25,6 +25,16 @@
   background-color: currentColor;
   flex-shrink: 0;
 }
+
+/* .body_section.projects {
+  background-color: #1E293B;
+}
+.body_section.about {
+  background-color: #0F172A;
+}
+.body_section.contact {
+  background-color: #1E293B;
+} */
 
 /* .body_section.projects */
 .body_section.projects .body_section_items {
@@ -50,7 +60,8 @@
   padding: 0;
   overflow: hidden;
 
-  border: 1px solid gray;
+  background-color: #1E293B;
+  border: 1px solid #94A3B8;
   border-radius: 8px;
 }
 
@@ -84,7 +95,7 @@
 
 .body_section.projects .body_section_item hr {
   border: none;
-  border-top: 1px solid #404040;
+  border-top: 1px solid #94A3B8;
   margin: 12px 0;
 }
 
@@ -109,6 +120,7 @@
   font: inherit;
   color: inherit;
   cursor: pointer;
+  font-family: "Geist", sans-serif;
 }
 
 .body_section.projects .body_section_item_trigger::after {
@@ -123,7 +135,7 @@
 }
 
 .body_section.projects .body_section_item:focus-within {
-  outline: 2px solid #64ffda;
+  outline: 2px solid #94A3B8;
 }
 
 /* .body_section.about */
@@ -143,6 +155,7 @@
   line-height: 1.6;
   text-align: left;
   margin: 0;
+  font-family: "Geist", monospace;
 }
 
 .body_section.about .body_section_responsibilities {
@@ -153,23 +166,25 @@
 
 .body_section_responsibility {
   padding: 20px;
-  border: 1px solid #404040;
+  border: 1px solid #94A3B8;
   border-radius: 8px;
-  background-color: #1c2030;
+  background-color: #1E293B;
   text-align: left;
 }
 
 .responsibility_title {
-  color: #64ffda;
+  color: #38BDF8;
   font-size: 1.1rem;
   font-weight: 600;
   margin: 0 0 8px;
+  font-family: "Geist", sans-serif;
 }
 
 .responsibility_description {
   line-height: 1.6;
   margin: 0;
   white-space: pre-line;
+  font-family: "Geist", monospace;
 }
 
 /* .body_section.contact */
@@ -205,8 +220,9 @@
   gap: 10px;
 
   background-color: transparent;
-  color: #64ffda;
-  border: 1px solid #64ffda;
+  color: #38BDF8;
+  border: 1px solid #38BDF8;
+  font-family: "Geist", monospace;
 
   transition:
     background-color 0.2s ease,
@@ -214,7 +230,7 @@
 }
 
 .body_section.contact .body_section_item_trigger:hover {
-  background-color: #64ffda;
+  background-color: #38BDF8;
   color: #100e20;
 }
 
@@ -233,7 +249,7 @@
 }
 
 .modal_close_button:hover {
-  color: #64ffda;
+  color: #38BDF8;
 }
 
 .body_section_modal {
@@ -249,8 +265,8 @@
   overflow: hidden;
 
   padding: 25px;
-  background-color: #1c2030;
-  color: white;
+  background-color: #0F172A;
+  color: #F8FAFC;
 
   border: 1px solid gray;
   border-radius: 12px;
@@ -270,18 +286,24 @@
   height: fit-content;
   margin: 0 auto;
   text-align: left;
+  font-family: "Geist", monospace;
+}
+
+.modal_data_section h2 {
+  font-family: "Geist", sans-serif;
 }
 
 .modal_role {
   display: flex;
   align-items: center;
   margin-top: 10px;
-  color: #64ffda;
+  color: #38BDF8;
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
   gap: 8px;
+  font-family: "Geist", sans-serif;
 }
 
 .modal_role::before {
@@ -308,9 +330,9 @@
   font-weight: 600;
   gap: 10px;
 
-  background-color: #64ffda;
-  color: #100e20;
-  border: 1px solid #64ffda;
+  background-color: #38BDF8;
+  color: #0F172A;
+  border: 1px solid #38BDF8;
 }
 
 @media (max-width: 768px) {

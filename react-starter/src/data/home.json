@@ -6,78 +6,78 @@
             {
                 "title": "Cubimo",
                 "role": "Lead Developer",
-                "imageSrc": "/images/favicon.svg",
+                "imageSrc": "/images/project_images/cubimo-evolution.jpg",
                 "description": "I led development and contributed to every gameplay system. I focused on the Cubipedia, creature behaviors and interactions, challenger fights, and boss encounters. I also reviewed code and mentored junior developers one-on-one.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=f0b202cb-af86-47c1-949a-bbdc2ac4f8ee"
             },
             {
                 "title": "Lightyear",
                 "role": "Secondary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/lightyear.jpg",
+                "description": "I wrote nearly all of the gameplay code for Lightyear. A teammate built the Asteroids-style spaceship sequence.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=ded4fa06-086c-43e6-8d80-5eef22916ff5"
             },
             {
                 "title": "Minions",
                 "role": "Secondary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/minions.jpg",
+                "description": "I built the bank heist and racing minigames for the original release. I also contributed to other minigames, helped build the collectible system, and worked on most of the props.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=807bbbc2-5aac-44e8-9d69-2b7303f25087"
             },
             {
                 "title": "Dragon Ball Z",
                 "role": "Secondary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/dragon-ball-z.jpg",
+                "description": "I joined mid-project to help the lead developer implement tournament systems and attack mechanics. I also created several props and fixed gameplay bugs.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=4730409a-ba78-416b-9589-6d089218047c"
             },
             {
                 "title": "Mining Expansion",
                 "role": "Primary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/mining-expansion.jpg",
+                "description": "I wrote all of the gameplay code for Mining Expansion.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=d0e490fd-5b00-450b-9d19-80fc3254f067"
             },
             {
                 "title": "Zombie World",
                 "role": "Secondary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/zombie-world.jpg",
+                "description": "I took over bug fixing when the original developer left and resolved every reported issue.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=62929e8b-d049-4eea-89f2-7e23b66d71e5"
             },
             {
                 "title": "Furniture Expansion",
                 "role": "Primary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/furniture-expansion.jpg",
+                "description": "I wrote all of the gameplay code for Furniture Expansion.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=9edb89c7-3f88-4e75-81ce-cb104feab206"
             },
             {
                 "title": "Dragon Expansion",
                 "role": "Secondary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/dragon-expansion.jpg",
+                "description": "I developed the gameplay mechanics for the dragons and the minigames.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=27f9de9b-6343-4e0e-988a-d34807e441e1"
             },
             {
                 "title": "World of Magic: Flame Prince",
                 "role": "Primary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/world-of-magic-flame-prince.jpg",
+                "description": "I wrote all of the gameplay code for World of Magic: Flame Prince.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=e755099b-9ade-44f4-a6a1-6f685867dac3"
             },
             {
                 "title": "Magic School",
                 "role": "Secondary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/magic-school.jpg",
+                "description": "I worked alongside the lead developer to build the core gameplay systems for Magic School.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=7a07e200-fbb6-4ea7-9a96-8f3bec93a121"
             },
             {
                 "title": "Modern Furniture",
                 "role": "Primary Developer",
-                "imageSrc": "/images/favicon.svg",
-                "description": "A personal website developed using React and TypeScript.",
+                "imageSrc": "/images/project_images/modern-furniture-10.jpg",
+                "description": "I built every gameplay system and wrote all of the gameplay code for Modern Furniture.",
                 "href": "https://marketplace.minecraft.net/en-us/pdp?id=6fd45106-1819-4c90-b2f6-7a5c9684b142"
             }
         ]
