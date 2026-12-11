@@ -25,6 +25,9 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+  --navbar-height: 80px;
+  --navbar-spacing: 20px;
+
   @media (max-width: 1024px) {
     font-size: 16px;
   }
@@ -88,6 +91,11 @@ h2 {
   margin: 0 0 8px;
   @media (max-width: 1024px) {
     font-size: 20px;
+  }
+}
+@media (max-width: 600px) {
+  :root {
+    --navbar-height: 120px;
   }
 }
 /* p {

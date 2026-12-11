@@ -109,9 +109,31 @@
     flex-shrink: 0;
 }
 
-
 @media (max-width: 600px) {
-  .header {
-    flex-direction: column;
-  }
+    .header {
+        height: auto;
+        min-height: 400px;
+    }
+
+    .header_image {
+        position: absolute;
+        inset: 0;
+    }
+
+    .header_content {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 400px;
+        box-sizing: border-box;
+
+        padding: 40px 8%;
+
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .header_buttons {
+        gap: 10px;
+    }
 }
